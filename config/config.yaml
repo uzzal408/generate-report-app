@@ -1,0 +1,23 @@
+report_db:
+  host: "127.0.0.1"
+  port: 3306
+  user: "root"
+  password: ""
+  database: "report_db"
+  max_open_conns: 5
+  max_idle_conns: 2
+
+outbox_db:
+  host: "127.0.0.1"
+  port: 3306
+  user: "root"
+  password: ""
+  database: "sms_db"
+  max_open_conns: 10
+  max_idle_conns: 5
+
+report:
+  output_path: "/var/www/html/portalapp/public/report"
+  chunk_size: 10000
+  poll_interval_seconds: 30
+  stuck_timeout_minutes: 30

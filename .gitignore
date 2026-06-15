@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build output
+report-worker
+*.exe
+*.out
+
+# Config with secrets — copy config/config.yaml.example and fill in credentials
+config/config.yaml
+
+# Go
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
